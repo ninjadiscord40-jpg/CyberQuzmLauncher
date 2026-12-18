@@ -1,6 +1,6 @@
 {
   "version": "1.0.1",
-  "notes": "",
+  "notes": "اي يعم",
   "files": {
     "account_tools.py": "86ec5ff9145527bcf31082363c8a369bb0059bcfb58227a829d876bc73e16d5b",
     "background.png": "e820dcfe8afe2b483ac54e945a73547cfad23c5e8419bc70bf92b8b018e9a919",
@@ -10,7 +10,7 @@
     "fonts/Cairo-Bold.ttf": "a0e58d71b85b15902ea87914d8e31a6d22da48ac2db70213dcfd1a7dad3f198a",
     "fonts/Cairo-Regular.ttf": "44786a38e27c58262cbd65341beda4fa4f6c7085ec42e830b35ba1ae37807030",
     "icon.ico": "fd6c3ce1b0e12b2cb67e60dba0acff15cd7feb19941e688ca16837cc291f229d",
-    "launcher.py": "f5bb7a45df450cc2ed697555a39b963cd96f1a701b3a3353fd4343b1274bf4fc",
+    "launcher.py": "1c8751126fc07b3a7f6db1941471d6b6ef57e4a635cd8b92bb022b4a33c6a830",
     "updater.py": "975c74fa88497b3d75f1be0ca1b844b4146ddd7aa110ca15a8006f2c45b38542"
   }
 }
