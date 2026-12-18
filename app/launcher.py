@@ -402,13 +402,6 @@ QPushButton#account {
 QPushButton#account:hover { background: qlineargradient(x1:0,y1:0,x2:1,y2:0, stop:0 #ffdc85, stop:1 #ff9c4d); }
 QPushButton#account:pressed { background: #e08a22; }
 QPushButton#account:disabled { background: #251e42; color: #8a82a8; }
-QPushButton#play {
-    background: rgba(139,108,255,0.14); color: #d9ceff; border: 1px solid %(violet)s; border-radius: 12px;
-    font-family: Cairo; font-size: 16px; font-weight: 700;
-}
-QPushButton#play:hover { background: rgba(139,108,255,0.32); color: #ffffff; }
-QPushButton#play:pressed { background: rgba(139,108,255,0.48); }
-QPushButton#play:disabled { color: #7d7596; border-color: %(line)s; background: transparent; }
 QPushButton#update {
     background: rgba(91,227,160,0.14); color: %(green)s; border: 1px solid %(green)s; border-radius: 12px;
     font-family: Cairo; font-size: 14px; font-weight: 700; padding: 0 14px;
@@ -425,7 +418,7 @@ QPushButton#danger {
     border-radius: 10px; font-family: Cairo; font-size: 13px; font-weight: 700; padding: 6px 16px;
 }
 QPushButton#danger:hover { background: rgba(255,107,122,0.28); }
-""" % dict(gold=GOLD, line=LINE, muted=MUTED, red=RED, violet=VIOLET, green=GREEN)
+""" % dict(gold=GOLD, line=LINE, muted=MUTED, red=RED, green=GREEN)
 
 
 # ------------------------------------------------------------------ جسر بين الـ threads والواجهة
@@ -583,13 +576,14 @@ class Launcher(QWidget):
         v.addWidget(self.lbl_screen)
 
         # العب: يفتح اللعبة بس من غير منظور
-        self.btn_play = QPushButton("العب  (من غير منظور)")
-        self.btn_play.setObjectName("play")
+        self.btn_play = QPushButton("العب")
+        self.btn_play.setObjectName("account")              # نفس ستايل زرار «عاوز حساب؟»
         self.btn_play.setCursor(Qt.PointingHandCursor)
-        self.btn_play.setFixedHeight(40)
+        self.btn_play.setFixedHeight(50)
         self.btn_play.clicked.connect(self.on_play_clicked)
         v.addSpacing(8)
         v.addWidget(self.btn_play)
+        v.addSpacing(8)
 
         v.addStretch(1)
 
